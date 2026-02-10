@@ -1,0 +1,81 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+}
+
+.main-container{
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    margin-top: 50px;
+}
+
+.subclass{
+    font-size: 12px;
+}
+
+.card{
+    background: white;
+    width: 250px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    border-top: 1px solid black;
+    
+}
+
+.card h1{
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+
+
+.card ul{
+    list-style: none;
+    padding: 0;
+}
+
+.card ul li{
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.card li:nth-child(odd){
+    background-color: rgb(233, 224, 224);
+}
+
+button{
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    background: #222;
+    color: white;
+    cursor: pointer;
+}
+
+.card-popular{
+    border: 2px solid #e58ca0;
+}
+
+.text{
+    color:#e58ca0;
+}
+
+.badge{
+    background: #e58ca0;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    position: relative;
+    top:-10px;
+}
+.btn{
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    background: #ef8ac3;
+    color: white;
+    cursor: pointer;
+}

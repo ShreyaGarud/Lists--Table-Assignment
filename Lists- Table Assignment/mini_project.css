@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #82a0d4;
+    margin: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #333;
+    color: white;
+}
+
+/* Menu Styling */
+.menu {
+    background-color: rgb(49, 109, 96);
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+.menu ul {
+    list-style-type: square;
+}
+
+.menu ol {
+    list-style-type: decimal;
+}
+
+.menu li {
+    padding: 5px 0;
+}
+
+/* Table Styling */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgb(207, 117, 117);
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+th {
+    background-color: #9c4e4e;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+}

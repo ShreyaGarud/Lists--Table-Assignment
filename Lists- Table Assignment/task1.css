@@ -1,0 +1,94 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(3, 54, 96)
+}
+
+.h1{
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+    font-size: 25px;
+    
+}
+
+.container{
+    
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 40px;
+    
+    
+}
+
+.lists{
+    background-color: white;
+    width: 300px;
+    height: 200px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+}
+
+.fruits{
+    background:#1da003;
+    color: white;
+    padding:15px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+ul, ol{
+    list-style-position: inside;
+    padding: 20px;
+    text-align: left;
+    height: 300px;
+    height: 300px;
+    
+
+}
+
+.f1{
+    margin: 7px 0;
+    font-size: 16px;
+    margin-bottom: 20px;
+    background: #81c174;
+
+}
+
+
+.vegetables{
+    background:#732e9b;
+    color: white; 
+    padding:15px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.v1{
+    margin: 7px 0;
+    font-size: 16px;
+    margin-bottom: 20px;
+    background: rgb(235, 195, 235);
+
+}
+
+
+
+
+.groceries{
+    background: rgb(254, 110, 134);
+    color: white; 
+    padding:15px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.g1{
+    margin: 7px 0;
+    font-size: 16px;
+    margin-bottom: 20px;
+    background: rgb(239, 192, 171);
+
+}
